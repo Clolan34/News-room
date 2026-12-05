@@ -1,0 +1,2 @@
+# GlobalPulse Ghana
+Open index.html in a browser or deploy the folder to any static hosting provider. No build step. Headlines are requested from Google News RSS via the public rss2json service, which may be rate-limited or unavailable. Direct Google News category links are provided as fallback. The page refreshes every 15 minutes while open; it does not run a background daily digest. Market links point to official sources; no live market data API is configured.
